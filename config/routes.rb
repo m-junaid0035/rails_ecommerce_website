@@ -42,7 +42,7 @@ devise_for :admins, controllers: {
   post "checkout" => "checkouts#create"
   get "success" => "checkouts#success"
   get "cancel" => "checkouts#cancel"
-  post "/webhooks/stripe" => "webhooks#stripe"
+  post '/webhook', to: 'webhooks#stripe'
   
   get "shop", to: "pages#shop", as: :shop
   get "about", to: "pages#about", as: :about
